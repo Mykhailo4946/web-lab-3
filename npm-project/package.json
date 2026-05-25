@@ -1,0 +1,17 @@
+{
+  "name": "@misha_test/npm-project",
+  "version": "1.0.1",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/misha_test/npm-project.git"
+  },
+  "license": "ISC",
+  "description": "My awesome project",
+  "dependencies": {}
+}
